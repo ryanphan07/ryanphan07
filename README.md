@@ -5,13 +5,14 @@ CS student at UC Berkeley (graduating May 2027), Regents' and Chancellor's Schol
 ### What I've built
 
 - **GoFundMe, Data Platform intern (summer 2026):** built Snowflake Portal end to end, a Python/FastAPI access-governance service that answers "who has access to what" across 3 production Snowflake accounts through 18 REST endpoints and 13 MCP tools for LLM assistants. Cut permission resolution from hours to seconds with one recursive SQL CTE. (Company code, not public.)
-- **[Maneframe](https://github.com/ryanphan07/maneframe):** a local-first app that turns lion dance video into time-synced spoken AI commentary, using OpenCV, a local multimodal LLM served with llama.cpp, FastAPI, React, and ffmpeg. Portable Windows release; 415 pytest and 36 Vitest tests in CI.
-- **[GC Wrapped](https://github.com/ryanphan07/GC-Wrapped):** a privacy-first data and AI platform over my own group chats, running locally at $0 API spend: an Airflow + dbt ELT pipeline into PostgreSQL (10,796 messages, 21 dbt models, 201 data tests), consent enforced in the database, and local RAG Q&A with citations (pgvector, llama.cpp; recall@5 0.707 on 41 hand-written questions).
+- **[Maneframe](https://github.com/ryanphan07/maneframe):** a local-first app that turns lion dance video into time-synced spoken AI commentary, using OpenCV, a local multimodal LLM served with llama.cpp, FastAPI, React, and ffmpeg. Portable Windows release, and every pull request is tested in a real browser.
+- **[GC Wrapped](https://github.com/ryanphan07/GC-Wrapped):** a privacy-first data and AI platform over my own group chats, running locally at $0 API spend: an Airflow + dbt ELT pipeline into PostgreSQL (10,796 messages), consent enforced in the database, and local RAG Q&A with citations (pgvector, llama.cpp; recall@5 0.707 on 41 hand-written questions).
+- **[Zugzwang](https://github.com/ryanphan07/zugzwang):** chess research on AWS that asks whether players get worse after losing. A Go parser and PySpark on ECS Fargate process about 95 million Lichess games a month, with the rules fixed in advance and a second month held back as a check. Both effects fell below my preset threshold, so I report them as not confirmed.
 - **[Resume Agent](https://github.com/ryanphan07/resume-agent):** the AI agent I use for my own job search (Python, Claude Code, LaTeX). It tailors resumes from a fact bank, blocks any resume that fails its one-page, ATS, and fact-traceability checks, and fills applications up to Submit for me to review. Public and MIT-licensed.
 
 ### Tools I use most
 
-Python · SQL · FastAPI · Snowflake · PostgreSQL · pgvector · dbt · Airflow · Docker · Kubernetes · Terraform · React · llama.cpp · MCP
+Python · Go · SQL · FastAPI · Snowflake · PostgreSQL · pgvector · dbt · Airflow · Docker · Kubernetes · Terraform · AWS · React · llama.cpp · MCP
 
 ### How I work
 
